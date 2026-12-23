@@ -64,19 +64,19 @@
       "imageUrl": "https://image.tmdb.org/t/p/original/ptqlN6mDIAqJjVA86J5eOoG82zc.jpg",
       "embedUrl": "https://voe.sx/e/jsllytiif1m0",
       "type": "embed"
+    },
+    {
+      "id": "1058425",
+      "title": "Confinement",
+      "year": 2026,
+      "genre": "Dokumentarni, Sport, Biografija",
+      "description": "...",
+      "imageUrl": "https://m.media-amazon.com/images/M/...",
+      "embedUrl": "https://voe.sx/e/jsllytiif1m0",
+      "preferPlayer": "exoplayer",
+      "subtitleUrl": "https://sevcet.github.io/schoder/Confinement.2026.1080p.WEB.h264-Ginnungagap.hr.srt",
+      "subtitleLang": "sr",
+      "type": "embed"
     }
-{
-  "id": "1058425",
-  "title": "Confinement",
-  "year": 2026,
-  "genre": "Dokumentarni, Sport, Biografija",
-  "description": "...",
-  "imageUrl": "https://m.media-amazon.com/images/M/...",
-  "embedUrl": "https://voe.sx/e/jsllytiif1m0",
-  "preferPlayer": "exoplayer",
-  "subtitleUrl": "https://sevcet.github.io/schoder/Confinement.2026.1080p.WEB.h264-Ginnungagap.hr.srt",
-  "subtitleLang": "sr",
-  "type": "embed"
-}
   ]
 }
