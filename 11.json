@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "Test Voe",
+  "description": "Test voe.sx embed",
+  "items": [
+    {
+      "id": "1058424",
+      "title": "xxx",
+      "year": 2026,
+      "genre": "xxx",
+      "imageUrl": "https://image.tmdb.org/t/p/original/ptqlN6mDIAqJjVA86J5eOoG82zc.jpg",
+      "embedUrl": "https://voe.sx/e/jsllytiif1m0",
+      "type": "embed"
+    }
+  ]
+}
