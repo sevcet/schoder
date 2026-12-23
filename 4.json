@@ -14,15 +14,15 @@
       "preferPlayer": "exoplayer",
       "type": "embed"
     },
-{
-  "id": "2",
-  "title": "Moana",
-  "year": 2026,
-  "genre": "Family, Fantasy, Comedy, Adventure",
-  "description": "Teenage Moana answers the Ocean's call and voyages beyond the reef of her island of Motunui with demigod Maui.",
-  "imageUrl": "https://image.tmdb.org/t/p/original/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
-  "embedUrl": "https://vidsrc.to/embed/movie/1108427", 
-  "type": "embed"
+    {
+      "id": "2",
+      "title": "Moana",
+      "year": 2026,
+      "genre": "Family, Fantasy, Comedy, Adventure",
+      "description": "Teenage Moana answers the Ocean's call and voyages beyond the reef of her island of Motunui with demigod Maui.",
+      "imageUrl": "https://image.tmdb.org/t/p/original/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
+      "embedUrl": "https://vidsrc.to/embed/movie/1108427",
+      "type": "embed"
     },
     {
       "id": "3",
@@ -44,7 +44,7 @@
       "embedUrl": "https://streamtape.com/e/Y7QokvGr97Fevq/",
       "preferPlayer": "exoplayer",
       "type": "embed"
-    }
+    },
     {
       "id": "5",
       "title": "Ja sam Zlatan",
@@ -56,6 +56,5 @@
       "preferPlayer": "exoplayer",
       "type": "embed"
     }
-
   ]
 }
