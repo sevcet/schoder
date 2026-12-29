@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "name": "Test",
   "description": "Test HLS presretanja",
   "items": [
@@ -126,6 +126,27 @@
       "description": "ExYu",
       "imageUrl": "https://domaceserije.net/slika-film/buba-u-uhu-2025.jpg",
       "embedUrl": "https://sve-epizode.net/exyuvid/video.php?search=glo-buba-u-uhu-2025",
+      "preferPlayer": "exoplayer",
+      "type": "embed"
+    },
+    {
+      "id": "11",
+      "title": "ExYu",
+      "year": 2026,
+      "genre": "Adventure",
+      "description": "ExYu",
+      "imageUrl": "https://image.tmdb.org/t/p/original/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
+      "embedUrl": "https://www.vidy.st/movie/1570488?color=DC2626&autoplay=true",
+      "type": "embed"
+    },
+    {
+      "id": "12",
+      "title": "ExYu",
+      "year": 2026,
+      "genre": "Adventure",
+      "description": "ExYu",
+      "imageUrl": "https://image.tmdb.org/t/p/original/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
+      "embedUrl": "https://www.vidy.st/movie/1570488?color=DC2626&autoplay=true",
       "preferPlayer": "exoplayer",
       "type": "embed"
     }
