@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "name": "Test",
   "description": "Test HLS presretanja",
   "items": [
@@ -156,8 +156,8 @@
       "year": 2026,
       "genre": "Adventure",
       "description": "ExYu",
-      "imageUrl": "https://image.tmdb.org/t/p/original/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "embedUrl": "https://www.vidy.st/movie/1567605?color=DC2626&autoplay=true",
+      "imageUrl": "https://image.tmdb.org/t/p/original/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "embedUrl": "https://www.vidy.st/movie/1300968?color=DC2626&autoplay=true",
       "type": "embed"
     },
     {
@@ -166,8 +166,8 @@
       "year": 2026,
       "genre": "Adventure",
       "description": "ExYu",
-      "imageUrl": "https://image.tmdb.org/t/p/original/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "embedUrl": "https://www.vidy.st/movie/1567605?color=DC2626&autoplay=true",
+      "imageUrl": "https://image.tmdb.org/t/p/original/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "embedUrl": "https://www.vidy.st/movie/1300968?color=DC2626&autoplay=true",
       "preferPlayer": "exoplayer",
       "type": "embed"
     }
