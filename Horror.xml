@@ -3823,6 +3823,21 @@
         </available_audio>
     </movie>
     <movie>
+        <title>Countdown</title>
+        <year>2019</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A young nurse downloads an app that tells her she only has three days to live. With time ticking away and a mysterious figure haunting her, she must find a way to save her life before time runs out.</description>
+        <imageUrl>https://img.youtube.com/vi/GN4j1Y2VcPI/0.jpg</imageUrl>
+        <videoId>GN4j1Y2VcPI</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
+        </available_audio>
+    </movie>
+    <movie>
         <title>Leprechaun: Back 2 tha Hood</title>
         <year>2003</year>
         <genre>Horror</genre>
@@ -9451,6 +9466,21 @@
         </available_subtitles>
         <available_audio>
             <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>The Night of the Hunted</title>
+        <year>1980</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A woman with no memories runs in fear through the night when she is rescued by a man passing by. They will both have to figure out who her mysterious enemies are and what they want to achieve.</description>
+        <imageUrl>https://img.youtube.com/vi/F-TPgAFI5Eo/0.jpg</imageUrl>
+        <videoId>F-TPgAFI5Eo</videoId>
+        <available_subtitles>
+            <sub>en</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>en</audio>
         </available_audio>
     </movie>
     <movie>
@@ -15515,6 +15545,55 @@
         <description>An experiment gone awry places a neurologist and a homicide detective in a psychopath's nightmarish world.</description>
         <imageUrl>https://img.youtube.com/vi/UIy_0GSm7xc/0.jpg</imageUrl>
         <videoId>UIy_0GSm7xc</videoId>
+        <available_subtitles>
+            <sub>ar</sub>
+            <sub>bg</sub>
+            <sub>bn</sub>
+            <sub>da</sub>
+            <sub>de</sub>
+            <sub>el</sub>
+            <sub>en</sub>
+            <sub>es</sub>
+            <sub>fa</sub>
+            <sub>fil</sub>
+            <sub>fr</sub>
+            <sub>hi</sub>
+            <sub>hr</sub>
+            <sub>hu</sub>
+            <sub>id</sub>
+            <sub>it</sub>
+            <sub>iw</sub>
+            <sub>ja</sub>
+            <sub>jv</sub>
+            <sub>ko</sub>
+            <sub>ml</sub>
+            <sub>ms</sub>
+            <sub>nl</sub>
+            <sub>no</sub>
+            <sub>pl</sub>
+            <sub>pt</sub>
+            <sub>ro</sub>
+            <sub>ru</sub>
+            <sub>si</sub>
+            <sub>su</sub>
+            <sub>sv</sub>
+            <sub>th</sub>
+            <sub>tr</sub>
+            <sub>vi</sub>
+            <sub>zh</sub>
+        </available_subtitles>
+        <available_audio>
+            <audio>default</audio>
+        </available_audio>
+    </movie>
+    <movie>
+        <title>Night of the Wild</title>
+        <year>2015</year>
+        <genre>Horror</genre>
+        <type>film</type>
+        <description>A large meteor crashes into a quiet town, and pet dogs become mysteriously aggressive. attacking and killing the residents. Teenager Roslyn and her old but faithful dog Shep are out camping when the attacks hit. Now separated by the chaos in town and blocked roads, Roslyn and the other members of her family must find each other by fighting back against the blood-thirsty hounds before the dogs take over the whole town and escape becomes impossible.</description>
+        <imageUrl>https://img.youtube.com/vi/kVmmo-a0Nxk/0.jpg</imageUrl>
+        <videoId>kVmmo-a0Nxk</videoId>
         <available_subtitles>
             <sub>ar</sub>
             <sub>bg</sub>
