@@ -1,71 +1,8 @@
 {
-  "version": 5,
+  "version": 6,
   "name": "Test",
   "description": "Test HLS presretanja",
   "items": [
-    {
-      "id": "1",
-      "title": "Abyss",
-      "year": 2026,
-      "genre": "Adventure",
-      "description": "Abyss",
-      "imageUrl": "https://domaceserije.net/slika-film/buba-u-uhu-2025.jpg",
-      "embedUrl": "https://player.abyssplayer.com/_niwFhp3E",
-      "type": "embed"
-    },
-    {
-      "id": "2",
-      "title": "Abyss",
-      "year": 2026,
-      "genre": "Adventure",
-      "description": "Abyss",
-      "imageUrl": "https://domaceserije.net/slika-film/buba-u-uhu-2025.jpg",
-      "embedUrl": "https://player.abyssplayer.com/_niwFhp3E",
-      "preferPlayer": "exoplayer",
-      "type": "embed"
-    },
-    {
-      "id": "3",
-      "title": "DS Cloud",
-      "year": 2026,
-      "genre": "Adventure",
-      "description": "DS Cloud",
-      "imageUrl": "https://domaceserije.net/slika-film/buba-u-uhu-2025.jpg",
-      "embedUrl": "https://dsplayer.site/embed2/video.php?slug=glo-buba-u-uhu-2025",
-      "type": "embed"
-    },
-    {
-      "id": "4",
-      "title": "DS Cloud",
-      "year": 2026,
-      "genre": "Adventure",
-      "description": "DS Cloud",
-      "imageUrl": "https://domaceserije.net/slika-film/buba-u-uhu-2025.jpg",
-      "embedUrl": "https://dsplayer.site/embed2/video.php?slug=glo-buba-u-uhu-2025",
-      "preferPlayer": "exoplayer",
-      "type": "embed"
-    },
-    {
-      "id": "5",
-      "title": "Byse",
-      "year": 2026,
-      "genre": "Adventure",
-      "description": "Byse",
-      "imageUrl": "https://domaceserije.net/slika-film/buba-u-uhu-2025.jpg",
-      "embedUrl": "https://bysebuho.com/e/5o15hz6f5x89",
-      "type": "embed"
-    },
-    {
-      "id": "6",
-      "title": "Byse",
-      "year": 2026,
-      "genre": "Adventure",
-      "description": "Byse",
-      "imageUrl": "https://domaceserije.net/slika-film/buba-u-uhu-2025.jpg",
-      "embedUrl": "https://bysebuho.com/e/5o15hz6f5x89",
-      "preferPlayer": "exoplayer",
-      "type": "embed"
-    },
     {
       "id": "7",
       "title": "Vidara",
